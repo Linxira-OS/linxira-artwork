@@ -19,6 +19,26 @@ provided the copyright and trademark notices are retained. See
 - Coral red `#F36F5D` — measurement endpoints and accent color
 - Deep ink `#0E1417` — reference axes and dark backgrounds
 
+## Theme Tokens (single source of truth)
+
+All Linxira sites share one token set: `tokens/linxira-theme.css`. It defines the
+`--t-*` variables (backgrounds, surfaces, text, borders, brand, signal, code,
+grid/glow) for **both** the dark (default) and light themes, plus the font stacks
+and spacing scale. Pages never hard-code brand hexes — they use `var(--t-brand)`,
+`var(--t-signal)`, `var(--t-bg)`, … so a single edit restyles every page and both
+themes at once.
+
+Two consumers hold byte-identical copies:
+
+- `Linxira-OS.github.io/src/styles/linxira-theme.css` — Astro site (main site, zeta, bio-sdk)
+- `linxira-wiki/docs/assets/stylesheets/linxira-theme.css` — MkDocs Material wiki
+
+Sync rule: edit `tokens/linxira-theme.css` here, then run
+`tools/sync-theme-tokens.sh` (writes both copies) or
+`tools/sync-theme-tokens.sh --check` (CI: exits 1 on any drift). Never hand-edit
+the copies — a `diff` between the three files must always be empty.
+
+
 ## File Structure
 
 ```
