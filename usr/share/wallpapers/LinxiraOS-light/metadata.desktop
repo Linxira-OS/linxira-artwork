@@ -1,7 +1,8 @@
 [Desktop Entry]
-Name=Linxira OS Light
+Name=Linxira Origin Light
+Name[zh_CN]=Linxira 原点浅色
 X-KDE-PluginInfo-Name=LinxiraOS-light
-X-KDE-PluginInfo-Version=1.0
+X-KDE-PluginInfo-Version=2.0
 X-KDE-PluginInfo-Category=Wallpapers
 X-KDE-PluginInfo-License=LicenseRef-Linxira-Brand
 X-KDE-PluginInfo-EnabledByDefault=true

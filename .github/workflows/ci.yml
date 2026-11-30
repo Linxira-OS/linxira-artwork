@@ -15,4 +15,16 @@ jobs:
           test -f usr/share/linxira/linxira-logo.svg
           test -f TRADEMARKS.md
           test -f assets/plymouth/linxira-plymouth-theme/watermark.png
+          test -f assets/wallpaper/origin-deep.svg
+          test -f assets/wallpaper/origin-glass.svg
+          test -f assets/wallpaper/origin-light.svg
+          test -f usr/share/wallpapers/LinxiraOS/contents/images/current.svg
+          test -f usr/share/wallpapers/LinxiraOS-glass/contents/images/current.svg
+          test -f usr/share/wallpapers/LinxiraOS-light/contents/images/current.svg
+          test -f usr/share/backgrounds/linxira/origin-deep.png
+          test -f usr/share/backgrounds/linxira/origin-glass.png
+          test -f usr/share/backgrounds/linxira/origin-light.png
+          cmp assets/wallpaper/origin-deep.svg usr/share/wallpapers/LinxiraOS/contents/images/current.svg
+          cmp assets/wallpaper/origin-glass.svg usr/share/wallpapers/LinxiraOS-glass/contents/images/current.svg
+          cmp assets/wallpaper/origin-light.svg usr/share/wallpapers/LinxiraOS-light/contents/images/current.svg
           echo "artwork assets verified"

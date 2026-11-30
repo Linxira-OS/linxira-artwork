@@ -56,15 +56,17 @@ assets/
     zeta-logo.svg       — Zeta sub-brand LZ mark (deep black base + bright teal + coral cursor)
     zeta-icon.ico       — Zeta icon (16/32/48/64/128/256 multi-size)
   wallpaper/             — wallpaper source files (SVG)
-    linxira-wallpaper.svg      — dark wallpaper
-    linxira-wallpaper-light.svg — light wallpaper
+    origin-deep.svg      — default dark wallpaper (Origin Deep)
+    origin-glass.svg     — dark glass alternative (Origin Glass)
+    origin-light.svg     — light wallpaper (Origin Light)
   welcome/               — welcome banners (SVG)
   ascii/                 — ASCII art
 usr/share/
   linxira/               — system-level branding files
   backgrounds/linxira/   — GNOME backgrounds
-  wallpapers/LinxiraOS/  — KDE wallpaper theme (dark)
-  wallpapers/LinxiraOS-light/ — KDE wallpaper theme (light)
+  wallpapers/LinxiraOS/        — KDE theme (Origin Deep, default)
+  wallpapers/LinxiraOS-glass/  — KDE theme (Origin Glass)
+  wallpapers/LinxiraOS-light/  — KDE theme (Origin Light)
 tools/
   export-png.sh          — SVG → PNG export script
 ```
@@ -125,8 +127,26 @@ Source files live in `assets/logo/`, kept in sync with the site's
 ./tools/export-png.sh
 ```
 
-Automatically exports the SVG wallpapers to PNG at three resolutions:
+Exports all three SVG wallpapers to PNG at three resolutions:
 1920x1080, 2560x1440, and 3840x2160.
+
+## Wallpaper Direction
+
+Dark is the default. The wallpaper must stay calm behind icons and panels; no
+text, no version number, no bright centre. The Origin Frame is a watermark, not
+a poster.
+
+| File | Theme | Use |
+|---|---|---|
+| `origin-deep.svg` | Origin Deep | Default dark; near-black field, low-contrast frame, teal glow |
+| `origin-glass.svg` | Origin Glass | Dark alternative with layered, frosted panes |
+| `origin-light.svg` | Origin Light | Complete light theme; same geometry, lower contrast |
+
+The KDE paths stay `LinxiraOS`, `LinxiraOS-glass` and `LinxiraOS-light`. The
+default Plasma panel keeps `LinxiraOS/contents/images/current.svg`.
+
+`usr/share/backgrounds/linxira/*.png` are the 2560x1440 exports used by the
+COSMIC background config; cosmic-bg's image loader does not decode SVG.
 
 ---
 
@@ -165,15 +185,17 @@ assets/
     zeta-logo.svg       — Zeta 子品牌 LZ 标识 (深黑底 + 亮青绿 + 珊瑚光标)
     zeta-icon.ico       — Zeta 图标 (16/32/48/64/128/256 多尺寸)
   wallpaper/             — 壁纸源文件 (SVG)
-    linxira-wallpaper.svg      — 深色壁纸
-    linxira-wallpaper-light.svg — 浅色壁纸
+    origin-deep.svg      — 默认深色壁纸（Origin Deep）
+    origin-glass.svg     — 深色玻璃备选（Origin Glass）
+    origin-light.svg     — 浅色壁纸（Origin Light）
   welcome/               — 欢迎横幅 (SVG)
   ascii/                 — ASCII 艺术
 usr/share/
   linxira/               — 系统级品牌文件
   backgrounds/linxira/   — GNOME 背景
-  wallpapers/LinxiraOS/  — KDE 壁纸主题 (深色)
-  wallpapers/LinxiraOS-light/ — KDE 壁纸主题 (浅色)
+  wallpapers/LinxiraOS/        — KDE 主题（Origin Deep，默认）
+  wallpapers/LinxiraOS-glass/  — KDE 主题（Origin Glass）
+  wallpapers/LinxiraOS-light/  — KDE 主题（Origin Light）
 tools/
   export-png.sh          — SVG → PNG 导出脚本
 ```

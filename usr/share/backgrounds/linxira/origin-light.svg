@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 3840 2160" role="img" aria-label="Linxira Origin Light wallpaper">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="3840" y2="2160" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E7EEED"/>
+      <stop offset="0.55" stop-color="#F1F6F5"/>
+      <stop offset="1" stop-color="#F8FBFA"/>
+    </linearGradient>
+    <radialGradient id="teal-glow" cx="0" cy="0" r="1" gradientTransform="translate(3260 420) rotate(90) scale(1900 2300)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0B7B76" stop-opacity="0.12"/>
+      <stop offset="0.5" stop-color="#0B7B76" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#0B7B76" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="coral-glow" cx="0" cy="0" r="1" gradientTransform="translate(3340 1930) rotate(90) scale(920 1200)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#C0422F" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#C0422F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="2440" y1="760" x2="3320" y2="1280" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.50"/>
+      <stop offset="0.55" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#D9E8E6" stop-opacity="0.34"/>
+    </linearGradient>
+    <pattern id="grid" width="160" height="160" patternUnits="userSpaceOnUse">
+      <path d="M160 0H0V160" fill="none" stroke="#0B7B76" stroke-width="1" opacity="0.04"/>
+    </pattern>
+  </defs>
+
+  <rect width="3840" height="2160" fill="url(#bg)"/>
+  <rect width="3840" height="2160" fill="url(#grid)"/>
+  <rect width="3840" height="2160" fill="url(#teal-glow)"/>
+  <rect width="3840" height="2160" fill="url(#coral-glow)"/>
+
+  <g fill="none" stroke="#0B7B76">
+    <rect x="1950" y="340" width="1560" height="1560" rx="36" stroke-width="2" opacity="0.08"/>
+    <rect x="2070" y="460" width="1320" height="1320" rx="28" stroke-width="2" opacity="0.10"/>
+    <rect x="2210" y="600" width="1040" height="1040" rx="22" stroke-width="2" opacity="0.11"/>
+    <path d="M1830 1680C2080 1680 2080 1440 2310 1440S2540 1200 2770 1200s230-240 460-240 230-240 460-240" stroke-width="2" opacity="0.11"/>
+    <path d="M1830 1810C2120 1810 2120 1530 2380 1530s260-280 520-280 260-280 520-280 260-280 520-280" stroke-width="2" opacity="0.06"/>
+  </g>
+
+  <g>
+    <rect x="2260" y="500" width="1180" height="1180" rx="10" fill="none" stroke="#0B7B76" stroke-width="2" opacity="0.18"/>
+    <path d="M2260 700V500H2460" fill="none" stroke="#0B7B76" stroke-width="10" stroke-linecap="square" opacity="0.40"/>
+    <circle cx="2320" cy="560" r="7" fill="#C0422F" opacity="0.90"/>
+    <rect x="2440" y="760" width="880" height="520" rx="40" fill="url(#glass)" stroke="#0B7B76" stroke-width="1.5" stroke-opacity="0.16"/>
+    <path d="M2480 778H3280" fill="none" stroke="#FFFFFF" stroke-width="1.5" opacity="0.65"/>
+  </g>
+</svg>
