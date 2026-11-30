@@ -43,7 +43,7 @@ test -f assets/plymouth/linxira-plymouth-theme/watermark.png
 
 ## 版本与发布
 
-- 版本唯一来源是根目录 `VERSION`(当前 1.2.0)。
+- 版本唯一来源是根目录 `VERSION`(当前 1.2.1)。
 - 提交 `VERSION` 变更即触发 `.github/workflows/release.yml` 建 `v<VERSION>` Release,再由 `packages/auto-bump.yml` 走全自动发布链。**禁止手工 bump 或手工改 PKGBUILD**。
 - 本仓默认分支为 `master`(以工作区总纲第 3 节为准)。
 

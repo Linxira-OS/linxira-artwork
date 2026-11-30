@@ -140,7 +140,7 @@ a poster.
 |---|---|---|
 | `origin-deep.svg` | Origin Deep | Default dark; near-black field, low-contrast frame, teal glow |
 | `origin-glass.svg` | Origin Glass | Dark alternative with layered, frosted panes |
-| `origin-light.svg` | Origin Light | Complete light theme; same geometry, lower contrast |
+| `origin-light.svg` | Origin Light | Mid-tone sage light theme; Poincare-disk geodesics and sparse recursive triangles |
 
 The KDE paths stay `LinxiraOS`, `LinxiraOS-glass` and `LinxiraOS-light`. The
 default Plasma panel keeps `LinxiraOS/contents/images/current.svg`.
