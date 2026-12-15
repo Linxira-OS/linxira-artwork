@@ -4,14 +4,18 @@ Official artwork repository for Linxira OS. Contains brand logos, wallpapers, ic
 
 ## Copyright and Trademarks
 
-Linxira, Linxira OS, Origin Frame, the Logo, icons, wallpapers, the Plymouth theme,
-and welcome banners in this repository are Linxira OS brand assets; all rights
-are reserved by default. Without written permission, these assets must not be
-used for the branding of other distributions, products, or organizations, nor
-in any way that implies official endorsement. Redistribution bundled with
-unmodified Linxira OS images or unmodified Linxira packages is permitted,
-provided the copyright and trademark notices are retained. See
-[`TRADEMARKS.md`](TRADEMARKS.md) for the full policy.
+Linxira™, Linxira OS™, Origin Frame™, Zeta™, and the Zeta LZ mark™, together
+with the Logo, icons, wallpapers, the Plymouth theme, and welcome banners in
+this repository, are unregistered trademarks and brand assets claimed through
+use by the Linxira OS project; all rights are reserved. Without written
+permission, these assets must not be used for the branding of other
+distributions, products, or organizations, nor in any way that implies official
+endorsement. Forks must rename the project and replace the marks.
+Redistribution bundled with unmodified Linxira OS images or unmodified Linxira
+packages is permitted, provided the copyright and trademark notices are
+retained. See [`TRADEMARKS.md`](TRADEMARKS.md) for the full policy.
+
+The single official character/persona is **Linxira (林曦冉)**, shared by Linxira OS, Zeta, and the Linxira model family: see [`characters/linxira.md`](characters/linxira.md).
 
 ## Brand Colors
 
@@ -156,11 +160,14 @@ Linxira OS 官方美术资源仓库。包含品牌 Logo、壁纸、图标及欢�
 
 ### 版权与商标
 
-本仓库中的 Linxira、Linxira OS、原点框（Origin Frame）、Logo、图标、壁纸、Plymouth
-主题和欢迎横幅属于 Linxira OS 品牌资产，默认保留全部权利。未经书面许可，
-不得将这些资产用于其他发行版、产品或组织的品牌标识，也不得暗示官方背书。
+本仓库中的 Linxira™、Linxira OS™、Origin Frame（原点框）™、Zeta™ 与 Zeta LZ 标识™，
+以及 Logo、图标、壁纸、Plymouth 主题和欢迎横幅，是 Linxira OS 项目通过使用主张的
+未注册商标与品牌资产，保留全部权利。未经书面许可，不得将这些资产用于其他发行版、
+产品或组织的品牌标识，也不得暗示官方背书；衍生发行版（fork）必须改名并更换标识。
 允许在未修改的 Linxira OS 镜像或未修改的 Linxira 软件包中随附分发，但必须保留
 版权和商标声明。完整政策见 [`TRADEMARKS.md`](TRADEMARKS.md)。
+
+官方唯一拟人角色为 **林曦冉（Linxira）**，由 Linxira OS、Zeta 与 Linxira 模型家族共用：见 [`characters/linxira.md`](characters/linxira.md)。
 
 ### 品牌色
 
